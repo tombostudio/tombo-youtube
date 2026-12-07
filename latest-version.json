@@ -1,0 +1,10 @@
+{"version":"1.0.2",
+"build_date":"2026.12.07",
+"force":false,
+"changelog":{
+	"vi":"• Sửa lỗi & tăng tốc\n• Chỉ cần cài đè, không mất dữ liệu.\n• Siêu tiết kiệm 5G",
+	"en":"• Fix bugs & boost speed\n• Install over the existing app, no data loss\n• Ultra data-saving 5G",
+"image_url":"https://pub-016d9d6e601a4bbda530216cf3113d44.r2.dev/bg/update_banner_01.png",
+"store_url":"",
+"apk_url":"https://docbaos.com/r?url=https://drive.google.com/drive/folders/1nPE9_61QywEoshDE-HFwICeQVg4de4_X"
+}
